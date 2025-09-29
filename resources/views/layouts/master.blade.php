@@ -10,10 +10,13 @@
     {{-- HEADER --}}
     <header>
         <h1>UTS – Sistem Toko</h1>
-        <nav>
-            <a href="{{ url('/') }}">Home</a> |
-            <a href="{{ route('uts') }}">UTS</a>
-        </nav>
+<nav>
+    <a href="{{ url('/') }}">Home</a> |
+    <a href="{{ route('uts') }}">UTS</a> |
+    <a href="{{ route('uts.web') }}">Menu UTS Pemrograman Web</a> |
+    <a href="{{ route('uts.database') }}">Menu UTS Database</a>
+</nav>
+
         <hr>
     </header>
 

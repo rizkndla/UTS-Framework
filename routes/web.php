@@ -42,6 +42,13 @@ Route::get('/uts', function () {
     return view('uts');   // memanggil resources/views/uts.blade.php
 })->name('uts');
 
+Route::get('/uts/web', function () {
+    return view('uts-web');
+})->name('uts.web');
+
+Route::get('/uts/database', function () {
+    return view('uts-database');
+})->name('uts.database');
 
 
 require __DIR__.'/auth.php';
