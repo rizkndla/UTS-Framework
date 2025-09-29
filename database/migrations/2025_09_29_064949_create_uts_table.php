@@ -12,12 +12,15 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('uts', function (Blueprint $table) {
-            $table->id('uts_id');           // primary key dengan nama uts_id
-            $table->string('nama_matkul');  // nama mata kuliah
-            $table->integer('jumlah_sks');  // jumlah sks (angka)
-            $table->text('keterangan');     // keterangan tambahan
-            $table->timestamps();           // kolom created_at & updated_at
-        });
+            $table->id('uts_id');         
+            $table->string('nama_matkul');  
+            $table->integer('jumlah_sks');  
+            $table->text('keterangan');     
+            $table->foreignId('user_id')
+                  ->constrained()        // otomatis refer ke kolom id di tabel users
+                  ->onDelete('cascade'); // kalau user dihapus, record uts ikut terhapus
+            $table->timestamps();         
+        }); 
     }
 
     /**
