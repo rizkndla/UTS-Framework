@@ -39,9 +39,11 @@ Route::get('/langganan', function () {
 });
 
 Route::get('/uts', function () {
-    return view('uts');   // memanggil resources/views/uts.blade.php
+    return view('uts');  
 })->name('uts');
 
+
+//
 Route::get('/uts/web', function () {
     return view('uts-web');
 })->name('uts.web');

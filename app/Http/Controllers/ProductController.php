@@ -35,7 +35,7 @@ class ProductController extends Controller
      */
     public function show(string $id)
     {
-        //
+        return view('barang', ['Isi_data'=> $id]);
     }
 
     /**
@@ -60,5 +60,18 @@ class ProductController extends Controller
     public function destroy(string $id)
     {
         //
+    }
+
+    /**
+     * ====== METHOD UNTUK TUGAS 4 ======
+     * Tampilkan angka dari parameter route.
+     */
+    public function indexTugas4($angka)
+    {
+        // contoh logika sederhana → angka dikali 2
+        $hasil = $angka * 2;
+
+        // kirim ke view resources/views/tugas4/index.blade.php
+        return view('tugas4.index', ['hasil' => $hasil]);
     }
 }

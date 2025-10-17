@@ -17,9 +17,8 @@ return new class extends Migration
             $table->integer('jumlah_sks');  
             $table->text('keterangan');     
             $table->foreignId('user_id')
-                  ->constrained()        // otomatis refer ke kolom id di tabel users
-                  ->onDelete('cascade'); // kalau user dihapus, record uts ikut terhapus
-            $table->timestamps();         
+                  ->constrained()       
+                  ->onDelete('cascade');
         }); 
     }
 
